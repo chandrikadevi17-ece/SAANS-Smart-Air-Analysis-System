@@ -37,3 +37,15 @@ Readings come from low-cost sensors and are indicative only. This is not a certi
 ## Author
 Chandrika Devi, B.Tech ECE, Vignan's Institute of Information Technology, Visakhapatnam
 
+## Hardware Prototype
+
+![SAANS Hardware Prototype](docs/docs/hardware%20prototype.webp)
+
+## ThingSpeak Monitoring
+
+![SAANS ThingSpeak Dashboard](docs/docs/hingspeak_dashboard.jpg.webp)
+
+## System Flow Diagram
+
+![SAANS Flow Diagram](docs/docs/flow_digram.png)
+
